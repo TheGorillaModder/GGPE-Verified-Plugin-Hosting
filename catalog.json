@@ -1,0 +1,37 @@
+{
+  "plugins": [
+    {
+      "id": "geo-builder",
+      "name": "Geo-Builder",
+      "version": "0.2.0",
+      "author": "TGMS Video Games",
+      "description": "Level building tool for Geo-Glitch featuring editable primitives, vertex and face editing, grid snapping, and procedural floor grid generation.",
+      "folder": "geo-builder",
+      "dllName": "Geo-Builder-Plugin.dll",
+      "apiVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "terrain-sculptor",
+      "name": "Terrain Sculptor",
+      "version": "0.1.0",
+      "author": "TGMS Video Games",
+      "description": "Heightmap and brush sculpting utilities for shaping terrain meshes, raising/lowering ground planes, and painting surface weights in Geo-Glitch.",
+      "folder": "terrain-sculptor",
+      "dllName": "Terrain-Sculptor-Plugin.dll",
+      "apiVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "scene-scatter",
+      "name": "Scene Scatter",
+      "version": "0.1.0",
+      "author": "TGMS Video Games",
+      "description": "Props and obstacle placement tool with random rotation, scale jitter, and surface alignment for rapid environment dressing.",
+      "folder": "scene-scatter",
+      "dllName": "Scene-Scatter-Plugin.dll",
+      "apiVersion": 1,
+      "enabled": true
+    }
+  ]
+}
