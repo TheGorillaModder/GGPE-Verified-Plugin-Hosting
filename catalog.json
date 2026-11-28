@@ -3,7 +3,7 @@
     {
       "id": "geo-builder",
       "name": "Geo-Builder",
-      "version": "0.2.0",
+      "version": "1.2.5",
       "author": "TGMS Video Games",
       "description": "Level building tool for Geo-Glitch featuring editable primitives, vertex and face editing, grid snapping, and procedural floor grid generation.",
       "folder": "geo-builder",
