@@ -1,0 +1,10 @@
+{
+  "id": "terrain-sculptor-plugin",
+  "name": "Terrain Sculptor",
+  "version": "0.1.0",
+  "author": "TGMS Video Games",
+  "description": "Heightmap and brush sculpting utilities for shaping terrain meshes, raising/lowering ground planes, and painting surface weights in Geo-Glitch.",
+  "dllName": "Terrain-Sculptor-Plugin.dll",
+  "apiVersion": 1.0.0,
+  "enabled": true
+}

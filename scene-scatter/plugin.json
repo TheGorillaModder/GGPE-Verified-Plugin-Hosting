@@ -1,0 +1,10 @@
+{
+  "id": "scene-scatter-plugin",
+  "name": "Scene Scatter",
+  "version": "0.1.0",
+  "author": "TGMS Video Games",
+  "description": "Props and obstacle placement tool with random rotation, scale jitter, and surface alignment for rapid environment dressing.",
+  "dllName": "Scene-Scatter-Plugin.dll",
+  "apiVersion": 1.0.0,
+  "enabled": true
+}
